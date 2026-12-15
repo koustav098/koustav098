@@ -14,7 +14,7 @@
 
 <br/>
 
-<img src="banner.png" alt="Koustav Sinha - AI & ML Engineer" width="85%"/>
+<img src="Banner.png" alt="Koustav Sinha - AI & ML Engineer" width="85%"/>
 
 </div>
 
