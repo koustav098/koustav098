@@ -1,11 +1,10 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Hi%2C%20I%27m%20Koustav%20Sinha&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20%26%20ML%20Engineer%20%7C%20Agentic%20AI%20%7C%20Generative%20AI&descAlignY=60&descSize=20" width="100%"/>
+
 
 <a href="https://github.com/koustav098">
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=2C9CF5&center=true&vCenter=true&width=650&lines=AI+%26+ML+Engineer;Machine+Learning+Pipelines;Agentic+AI+%7C+Generative+AI;Building+LLM-powered+applications;3rd-year+CS+(AI%26ML)+Student" alt="Typing SVG" />
 </a>
-
 <br/>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/koustav-sinha-57b303246)
